@@ -693,6 +693,7 @@ fn build(sysroot: Option<&str>) -> io::Result<()> {
         configure.arg("--enable-cuda-nvcc");
         configure.arg("--enable-cuvid");
         configure.arg("--enable-nvenc");
+        configure.arg("--enable-nvdec");
         configure.arg("--enable-cuda-llvm");
 
         let cuda_path = env::var("CUDA_PATH").unwrap_or(if target_os == "linux" {
